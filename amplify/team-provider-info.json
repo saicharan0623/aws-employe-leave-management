@@ -1,0 +1,15 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-leavesystemfrontend-dev-ca87e-authRole",
+      "UnauthRoleArn": "arn:aws:iam::756107512969:role/amplify-leavesystemfrontend-dev-ca87e-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::756107512969:role/amplify-leavesystemfrontend-dev-ca87e-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-leavesystemfrontend-dev-ca87e-deployment",
+      "UnauthRoleName": "amplify-leavesystemfrontend-dev-ca87e-unauthRole",
+      "StackName": "amplify-leavesystemfrontend-dev-ca87e",
+      "StackId": "arn:aws:cloudformation:us-east-1:756107512969:stack/amplify-leavesystemfrontend-dev-ca87e/dd438850-be5a-11f0-afd9-0affd0765e9f",
+      "AmplifyAppId": "d1gk0jawgaxiz0"
+    }
+  }
+}
